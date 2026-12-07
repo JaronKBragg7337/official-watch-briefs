@@ -1,4 +1,4 @@
 # Latest briefs
 
-- Homeland (2026-12-04): [homeland/2026-12-04.md](homeland/2026-12-04.md)
+- Homeland (2026-12-07): [homeland/2026-12-07.md](homeland/2026-12-07.md)
 - Global (2026-12-06): [global/2026-12-06.md](global/2026-12-06.md)
